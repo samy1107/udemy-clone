@@ -1,0 +1,90 @@
+/* Main navbar container */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  background-color: #fff;
+  border-bottom: 1px solid #e5e5e5;
+  gap: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Udemy logo */
+.navbar-left a {
+  font-size: 26px;
+  font-weight: bold;
+  color: #000;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+   color: #a435f0;
+}
+
+/* Center search */
+.navbar-center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.navbar-center input {
+  width: 90%;
+  max-width: 650px;
+  padding: 10px 16px;
+  border: 1px solid #ccc;
+  border-radius: 999px; /* fully rounded */
+  font-size: 15px;
+  background-color: #f7f7f7;
+  transition: 0.2s;
+}
+
+.navbar-center input:focus {
+  background-color: white;
+  border-color: #1c1c1c;
+  outline: none;
+  box-shadow: 0 0 3px rgba(0,0,0,0.2);
+}
+
+/* Right side links */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.navbar-right a {
+  text-decoration: none;
+  color: #1c1c1c;
+  font-size: 14px;
+}
+
+.navbar-right a:hover {
+  color: #5624d0; /* Udemy purple */
+}
+
+/* Buttons */
+.navbar-right button {
+  padding: 7px 14px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #1c1c1c;
+  background: transparent;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.navbar-right button:hover {
+  background: #f2f2f2;
+}
+
+/* Sign up (purple button) */
+.navbar-right a:last-child button {
+  background: #5624d0;
+  color: white;
+  border-color: #5624d0;
+}
+
+.navbar-right a:last-child button:hover {
+  background: #401c9b;
+}

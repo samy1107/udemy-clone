@@ -2,6 +2,9 @@ import Navbar from '../components/Navbar';
 
 export default function Home(){
     return(
-        <Navbar></Navbar>
+        <div>
+            <Navbar></Navbar>
+            
+        </div>
     )
 }
